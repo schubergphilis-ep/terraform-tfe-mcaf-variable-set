@@ -22,6 +22,7 @@ resource "tfe_variable" "default" {
   hcl             = each.value.hcl
   key             = each.key
   sensitive       = each.value.sensitive
-  value           = each.value.value
+  value           = each.value.sensitive ? null : each.value.value
+  value_wo        = each.value.sensitive ? each.value.value : null
   variable_set_id = tfe_variable_set.default.id
 }
