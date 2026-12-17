@@ -7,14 +7,14 @@ Terraform module to create HCP Terraform variable sets.
 
 | Name | Version |
 |------|---------|
-| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.9 |
-| <a name="requirement_tfe"></a> [tfe](#requirement\_tfe) | ~> 0.62 |
+| <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) | >= 1.11 |
+| <a name="requirement_tfe"></a> [tfe](#requirement\_tfe) | ~> 0.82 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_tfe"></a> [tfe](#provider\_tfe) | ~> 0.62 |
+| <a name="provider_tfe"></a> [tfe](#provider\_tfe) | ~> 0.82 |
 
 ## Modules
 
